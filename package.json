@@ -1,0 +1,9 @@
+{
+  "name": "autofill-field-marker",
+  "version": "1.1.1",
+  "private": true,
+  "description": "Userscript that tells password managers which input is the username, password or 2FA field.",
+  "license": "MIT",
+  "scripts": { "test": "sh test/run.sh" },
+  "devDependencies": { "playwright": "^1.40.0" }
+}

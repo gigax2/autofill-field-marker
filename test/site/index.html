@@ -1,0 +1,14 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>t</title>
+<style>.wrap{position:relative;margin:8px 0} .fake{position:absolute;left:0;top:0;width:200px;height:30px;background:#fff;line-height:30px;color:#999}</style></head><body>
+<form id="login">
+  <div class="wrap"><input type="search" name="user" readonly onfocus="this.removeAttribute('readonly')" style="width:200px;height:30px"></div>
+  <div class="wrap"><input type="text" name="pw" id="pw" autocomplete="new-password" style="width:200px;height:30px"><div class="fake">Password</div></div>
+  <button type="button" id="toggle" onclick="pw.type = pw.type==='password'?'text':'password'">show</button>
+</form>
+<iframe id="fr" src="http://localhost:8702/frame.html" width="420" height="120"></iframe>
+<div id="spa"></div>
+<div id="sh"></div>
+<script>
+setTimeout(()=>{ spa.innerHTML = '<input id="mat-input-3" placeholder="Customer no" type="number" style="width:200px;height:30px">' }, 800);
+setTimeout(()=>{ const r = sh.attachShadow({mode:'open'}); r.innerHTML='<div><label>Code <input class="c" style="width:200px;height:30px"></label></div>' }, 500);
+</script></body></html>
